@@ -30,24 +30,9 @@ The user flow explains how users navigate through the Language Learning App.
 
 Open App → Welcome Screen → Select Language → Learning Page → Choose Lesson → Start Learning
 
-![User Flow Diagram](user-flow.png)
-User Flow Diagram
+## User Flow Diagram
+
+![User Flow](<Userflow. screenshot. Png>)
 
 The user flow represents the navigation process of the Language Learning App.
-
-User Journey
-
-1. Open App
-2. Welcome Screen
-3. Select Language
-4. Learning Page
-5. Choose Lesson
-6. Start Learning
-
-User Flow Screenshot
-
-"User Flow" (./Userflow.%20screenshot.%20Png)
-
-Purpose
-
-The user flow helps users navigate through the application easily and understand the learning process.
+er flow helps users navigate through the application easily and understand the learning process.
