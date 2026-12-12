@@ -14,3 +14,13 @@ Figma
 
 ## Figma Prototype
 https://www.figma.com/design/8mr1kkLC3zoBYFRxux2GhX/Untitled?node-id=0-1&t=dKERr1MpCfuNWJL5-1https://www.figma.com/design/8mr1kkLC3zoBYFRxux2GhX/Untitled?node-id=0-1&t=dKERr1MpCfuNWJL5-1
+## Screenshots
+
+### Welcome Screen
+![Welcome](welcome-screen.png)
+
+### Language Selection
+![Language Selection](language-selection.png)
+
+### Learning Page
+![Learning Page](learning-page.png)
