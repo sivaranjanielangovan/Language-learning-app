@@ -30,7 +30,7 @@ The user flow explains how users navigate through the Language Learning App.
 
 Open App → Welcome Screen → Select Language → Learning Page → Choose Lesson → Start Learning
 
-## User Flow Diagram
+
 
 ![User Flow](<Userflow. screenshot. Png>)
 
