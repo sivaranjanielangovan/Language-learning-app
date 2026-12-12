@@ -24,3 +24,10 @@ https://www.figma.com/design/8mr1kkLC3zoBYFRxux2GhX/Untitled?node-id=0-1&t=dKERr
 
 ### Learning Page
 ![Learning Page](./learning-page.png.png)
+## User Flow Diagram
+
+The user flow explains how users navigate through the Language Learning App.
+
+Open App → Welcome Screen → Select Language → Learning Page → Choose Lesson → Start Learning
+
+![User Flow Diagram](user-flow.png)
