@@ -17,10 +17,10 @@ https://www.figma.com/design/8mr1kkLC3zoBYFRxux2GhX/Untitled?node-id=0-1&t=dKERr
 ## Screenshots
 
 ### Welcome Screen
-![Welcome](welcome-screen.png)
+![Welcome](./welcome-screen.png.png)
 
 ### Language Selection
-![Language Selection](language-selection.png)
+![Language Selection](./language-selection.png.png)
 
 ### Learning Page
-![Learning Page](learning-page.png)
+![Learning Page](./learning-page.png.png)
